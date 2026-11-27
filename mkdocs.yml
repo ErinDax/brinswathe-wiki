@@ -19,6 +19,7 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/handbook.css
 
 markdown_extensions:
   - admonition

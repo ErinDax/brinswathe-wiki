@@ -1,48 +1,26 @@
-# Brin's Wathe 百科
+---
+title: Brin's Wathe 百科
+hide:
+  - toc
+---
 
-!!! info "本 wiki 正在建设中"
-    内容由 brinswathe（b-w）源码提取整理，逐步完善。
+<div class="bw-ticket">
+<div class="bw-stub"><b>BRIN RAIL</b><span>乘员手册 / FIELD GUIDE</span></div>
+<h1>Brin’s Wathe <small>列车百科</small></h1>
+<p>从你抽到的身份开始，查能力、商店与胜利条件。</p>
+<nav class="bw-actions" aria-label="玩家速查"><a href="roles/">查角色 <span>→</span></a><a href="modifiers/">查词条</a><a href="changelog/">看更新</a></nav>
+</div>
 
-## 这是什么
+## 上车前核对
 
-**Brin's Wathe**（简称 **b-w**，模组 id `brinswathe`）是 **BRIN 列车** 整合包的专属扩展模组，在 wathe 基础上新增：
+**客户端与服务端必须使用同一版本。** 从 v3.1.1 起，版本不一致会在连接时断开。遇到提示时，把客户端的 Brin’s Wathe 换成服务器指定的版本。
 
-- **29 个特色角色**（傀儡师、恐怖分子、炸弹客、牛仔、拾骨师、钩锁师、半灵体、间谍、坠姆……）
-- **角色专属商店**（自毁装置、身份提示、解毒剂、炸弹等）
-- **丰富机制**（傀儡控制、爆炸链、牛仔决斗、替身转移、挂机踢出……）
-- **按角色定制的能力价格/冷却/持续时间配置**
+## 服主工具
 
+[配置项与默认值](config.md)　·　[/brin 命令速查](commands.md)
 
-## 快速导航
+## 关于这本手册
 
-| 页面 | 内容 |
-|---|---|
-| [角色](roles.md) | 29 角色总览（能力/商店/机制）|
-| [词条](modifiers.md) | 词条（modifier）说明 |
-| [配置](config.md) | ModConfig 全部配置项与默认值 |
-| [命令](commands.md) | /brin 系列命令 |
+Brin’s Wathe 是 BRIN 列车整合包的专属扩展，在 wathe 基础上加入角色、专属商店及决斗、替身转移等机制。部分角色与 kinswathe 联动。百科按模组源码整理，持续补充中。
 
-
-## 版本要求
-
-!!! warning "客户端与服务端版本必须一致"
-    从 **v3.1.1** 起，进服时会校验客户端与服务端的 b-w 版本。
-
-    不一致会**直接断开连接**，并提示：
-
-    > Brin's Wathe 版本与服务端不一致
-    > 请换成服务端的版本: x.y.z
-
-    更新服务端后，玩家必须同步换上**同版本**的客户端模组，否则进不了服。
-
-
-## 相关模组
-
-- wathe-b（基础模组）
-- kinswathe（猎刀角色，b-w 与 kinswathe 联动——如 HACKER 判定）
-
-## 内容来源与许可
-
-- 角色/机制内容整理自 **brinswathe**（GPL-2.0，© 2026 百家）
-- wathe 相关机制为描述性整理，未复制原版文本（wathe © 2024 doctor4t，All Rights Reserved）
-- 本百科 © 2026 ErinDax，以 [CC BY-SA 4.0](LICENSE) 许可发布
+内容整理自 brinswathe（GPL-2.0，© 2026 百家）；wathe 机制为描述性整理（© 2024 doctor4t）。本百科 © 2026 ErinDax，以 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可发布。

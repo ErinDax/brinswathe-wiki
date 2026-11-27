@@ -4,7 +4,7 @@
 
 ## 主动 · 钩锁
 
-准心对准 **16 格**内的一名存活玩家按下技能键，甩出钩锁把对方拉到自己身边，被钩中的玩家**眩晕 2 秒**。
+准心对准 **10 格**内的一名存活玩家按下技能键，甩出钩锁把对方拉到自己身边，被钩中的玩家默认**眩晕 0.5 秒**。以下数值按[源码 `b5a7802`](https://github.com/ErinDax/Brins-Wathe/tree/b5a7802) 核对。
 
 ## 判定细则
 
@@ -19,8 +19,8 @@
 
 | 配置项 | 默认值 |
 |---|---|
-| 钩锁范围 `hook_range` | 16（范围 1–32）|
-| 眩晕时长 `skill_duration_seconds` | 2 |
+| 钩锁范围 `hook_range` | 10 格（范围 1–32）|
+| 眩晕时长 `skill_duration_seconds` | 0.5 秒 |
 | 技能冷却 `skill_cooldown_seconds` | 90 |
 | 刀价 `shop_prices.knife` | 100 |
 | 疯魔 `shop_prices.psycho_mode` | 300 |
