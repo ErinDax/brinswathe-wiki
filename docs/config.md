@@ -1,7 +1,7 @@
 # 配置
 
 配置文件：**`config/brinswathe.json5`**（旧版 `brinswathe.json` 会在首次启动时自动迁移）。
-配置类：`cn.erindax.brinswathe.config.ModConfig`，默认值见 `Tunable`。本页按[源码 `b5a7802`](https://github.com/ErinDax/Brins-Wathe/tree/b5a7802) 核对：模组版本仍为 3.1.1，配置版本已是 **60**。同为 3.1.1 的早期构建可能不同。
+配置类：`cn.erindax.brinswathe.config.ModConfig`，可调参数默认值集中在 `cn.erindax.brinswathe.config.Tunable`；当前 `config_version = 58`（版本低于当前的旧配置会自动迁移新的默认值）。
 
 修改后可用 `/brinswathe reload` 在游戏内热重载，无需重启服务器。
 
@@ -9,7 +9,7 @@
 
 ```json5
 {
-  config_version: 60,
+  config_version: 58,
   announcement: [],
   afk_kick: { enabled: true, idle_seconds: 60, countdown_seconds: 60 },
   harpy: {
@@ -48,7 +48,7 @@
 
 | 角色 | `skill_cost` | 冷却 | 持续 | 商店价格 | 专属字段 |
 |---|---|---|---|---|---|
-| 傀儡师 `puppeteer` | 0 | 90 | 60 | 100 / 300 / 不出售 | `self_destruct_price` 350、`self_destruct_range` 2、`return_cooldown_seconds` 60、`destroy_cooldown_increase_seconds` 20、`recall_range` 4、`recall_clear_range` 6、`particle_delay_seconds` 45、`exposed_glow_seconds` 10、`killed_slowness_seconds` 15 |
+| 傀儡师 `puppeteer` | 0 | 200 | 60 | 100 / 300 / 300 | `self_destruct_price` 350、`self_destruct_range` 2、`return_cooldown_seconds` 60、`particle_delay_seconds` 45、`exposed_glow_seconds` 10、`killed_slowness_seconds` 15 |
 | 替身演员 `stunt_double` | 0 | 30 | 30 | 100 / 350 / 300 | — |
 | 灵媒 `medium` | 200 | 120 | 8 | 100 / 500 / 300 | — |
 | 合谋者 `conspirator` | 150 | 200 | 15 | 100 / 350 / 300 | — |
@@ -70,10 +70,10 @@
 | 赌徒 `gambler` | 100 | 0 | 0 | 100 / 300 / 300 | — |
 | 赎罪者 `penitent` | 0 | 0 | — | 100 / 300 / 300 | `identity_hint_price` 150、`antidote_price` 100、`starting_shield_layers` 0 |
 | 恐怖分子 `terrorist` | 0 | 0 | 0 | 100 / 300 / 300 | `explosion_range` 5、`explosion_survival_kills` 4、`revolver_shop_enabled` false |
-| 入殓师 `mortician` | 0 | 100 | 5 | 100 / 300 / 300 | `operated_forced_end_seconds` 30、`crawl_speed` 0.5、`corpse_shot_cooldown_seconds` 2 |
+| 入殓师 `mortician` | 0 | 100 | 5 | 100 / 300 / 300 | — |
 | 张师 `zhangshi` | 0 | 90 | 10 | 100 / 300 / 300 | `xuezi_price` 150、`xuezi_cooldown_seconds` 200、`xuezi_shield_layers` 1、`run_speed` 2.0 |
 | 坠姆 `zhuimu` | 350 | — | — | 平民默认 | `struggle_presses` 20、`axe_hits` 3、`axe_cooldown_seconds` 0.5 |
-| 钩锁师 `grappler` | 0 | 90 | 0.5 | 100 / 300 / 300 | `hook_range` 10（范围 1–32）|
+| 钩锁师 `grappler` | 0 | 90 | 2 | 100 / 300 / 300 | `hook_range` 16（范围 1–32）|
 | 半灵体 `half_spirit` | 0 | 120 | — | 100 / 300 / 300 | — |
 | 间谍 `spy` | — | — | — | 中立默认 | `correct_cooldown_seconds` 25、`wrong_cooldown_seconds` 120、`max_wrong_guesses` 2、`required_divisor` 2、`required_reduction` 1 |
 
