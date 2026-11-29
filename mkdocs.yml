@@ -48,6 +48,12 @@ nav:
       - 瓦伦西娜: roles/civilian/valentina.md
       - 安检员: roles/civilian/inspector.md
       - 坠姆: roles/civilian/zhuimu.md
+      - 劳大: roles/civilian/laoda.md
+      - 农场主: roles/civilian/farmer.md
+      - 幽灵乘务员: roles/civilian/ghost_attendant.md
+      - 模仿大师: roles/civilian/copycat.md
+      - 良子: roles/civilian/liangzi.md
+      - 祭司: roles/civilian/priest.md
     - 杀手阵营:
       - 傀儡师: roles/killer/puppeteer.md
       - 捕兽者: roles/killer/beast_trapper.md
@@ -59,6 +65,8 @@ nav:
       - 入殓师: roles/killer/mortician.md
       - 钩锁师: roles/killer/grappler.md
       - 半灵体: roles/killer/half_spirit.md
+      - 冰术士: roles/killer/ice_mage.md
+      - 武器商: roles/killer/arms_dealer.md
     - 杀手中立阵营:
       - 赎罪者: roles/killer-neutral/penitent.md
       - 恐怖分子: roles/killer-neutral/terrorist.md

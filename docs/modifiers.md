@@ -2,7 +2,7 @@
 
 词条（modifier）是 wathe 的修饰符系统，在开局时随机分配给玩家。以下是 b-w 新增的词条。
 
-可用 `/setEnabledModifier` 关闭某个词条（关闭后不再随机分配），或用 `/rolemodifierblacklist` 为指定职业屏蔽某个词条。
+可用 `/roleModifierBlacklist` 为指定职业屏蔽某个词条；也可在管理面板中逐个词条开关（关闭后不再随机分配）。
 
 ## 丧葬（funeral）
 

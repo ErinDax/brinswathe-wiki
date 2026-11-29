@@ -24,7 +24,7 @@
 
 ## 角色分配
 
-### `/setrolecount <类型> <数值>`
+### `/setRoleCount <类型> <数值>`
 
 设置各阵营角色数量，支持三种模式：
 
@@ -34,7 +34,7 @@
 
 类型：`neutral`（中立）、`killer`（杀手）、`vigilante`（义警）
 
-### `/forcerefreshrole`
+### `/forceRefreshRole`
 
 | 用法 | 说明 |
 |---|---|
@@ -43,13 +43,19 @@
 | `list` | 查看当前强制刷新职业列表 |
 | `clear` | 清空强制刷新职业列表 |
 
-### `/rolemodifierblacklist`
+### `/roleModifierBlacklist`
 
 | 用法 | 说明 |
 |---|---|
 | `add <职业> <特质>` | 将特质加入该职业的黑名单 |
 | `delete <职业> <特质>` | 从黑名单中移除 |
 | `list` | 查看职业特质黑名单配置 |
+
+## 个人统计
+
+| 指令 | 说明 |
+|---|---|
+| `/bwstats` | 查看自己的对局历史记录与个人统计 |
 
 ## 玩家指令
 
